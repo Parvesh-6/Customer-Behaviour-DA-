@@ -16,8 +16,8 @@ The main goal is to transform raw sales data into **actionable insights** that h
 
 ---
 
-## 📂 Data Source
-- Sales dataset (CSV / Database)
+##  Data Source
+- Customer_behaviour (CSV / Database)
 
 ### Data Includes:
 - Orders
@@ -28,7 +28,7 @@ The main goal is to transform raw sales data into **actionable insights** that h
 
 ---
 
-## ⚙️ Data Preprocessing
+## Data Preprocessing
 - Handling missing values  
 - Removing duplicates  
 - Data type conversions  
@@ -38,7 +38,7 @@ The main goal is to transform raw sales data into **actionable insights** that h
 
 ---
 
-## 📊 Exploratory Data Analysis (EDA)
+## Exploratory Data Analysis (EDA)
 - Sales trends over time  
 - Region-wise performance  
 - Top-performing products  
@@ -46,7 +46,7 @@ The main goal is to transform raw sales data into **actionable insights** that h
 
 ---
 
-## 📈 Dashboard (Power BI)
+## Dashboard (Power BI)
 
 ### Key KPIs:
 - 💰 Total Sales  
@@ -69,7 +69,7 @@ The main goal is to transform raw sales data into **actionable insights** that h
 
 ---
 
-## 🚀 How to Use
+## How to Use
 1. Clone the repository  
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
+   git clone https://github.com/your-Parvesh-6/Customer-Behaviour-DA-.git
